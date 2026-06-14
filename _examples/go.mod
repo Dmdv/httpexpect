@@ -7,7 +7,7 @@ require (
 	github.com/fasthttp/websocket v1.4.2
 	github.com/gavv/httpexpect/v2 v2.0.3
 	github.com/gin-gonic/gin v1.5.0
-	github.com/gorilla/websocket v1.4.2
+	github.com/gorilla/websocket v1.5.3
 	github.com/kataras/iris/v12 v12.1.8
 	github.com/klauspost/compress v1.9.8 // indirect
 	github.com/labstack/echo v3.1.0+incompatible
