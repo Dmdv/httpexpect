@@ -9,13 +9,12 @@ require (
 	github.com/gin-gonic/gin v1.5.0
 	github.com/gorilla/websocket v1.4.2
 	github.com/kataras/iris/v12 v12.1.8
-	github.com/klauspost/compress v1.9.8 // indirect
 	github.com/labstack/echo v3.1.0+incompatible
 	github.com/labstack/gommon v0.2.9 // indirect
 	github.com/moul/http2curl v1.0.0 // indirect
 	github.com/shurcooL/sanitized_anchor_name v1.0.0 // indirect
 	github.com/smartystreets/goconvey v0.0.0-20190731233626-505e41936337 // indirect
-	github.com/valyala/fasthttp v1.9.0
+	github.com/valyala/fasthttp v1.34.0
 	google.golang.org/appengine v1.0.0
 	gopkg.in/yaml.v2 v2.2.8 // indirect
 )
